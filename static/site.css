@@ -183,6 +183,7 @@ button.theme:hover { text-decoration: underline; color: var(--ink); }
   .hide-sm { display: none; }
   .contact { font-size: 19px; }
   .margin .record { margin-top: 34px; }
+  .record.facts dt { margin-top: 0; }
   table.arms td:nth-child(2) { white-space: normal; }
   table.arms td.num { width: 34px; }
 }
