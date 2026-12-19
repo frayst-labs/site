@@ -147,6 +147,19 @@ table.arms td:nth-child(2) { font-weight: 500; white-space: nowrap; }
 table.arms td.num { width: 56px; color: var(--muted); }
 .two.quad { row-gap: 34px; }
 p.tag { font-family: var(--mono); font-size: 12px; line-height: 1.5; color: var(--muted); margin: -6px 0 0; }
+
+/* customer strip under the headline: rendered only for entries approved in web/data/customers.json */
+.proof { border-top: 1px solid var(--rule); margin-top: 56px; padding-top: 20px; }
+.proof .label { font-family: var(--sans); font-size: 13px; color: var(--muted); margin: 0 0 14px; }
+ul.logos { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 44px; }
+ul.logos a { text-decoration: none; display: block; }
+ul.logos img { display: block; height: 28px; width: auto; max-width: 160px; filter: grayscale(1); opacity: .8; }
+ul.logos .word { font-family: var(--sans); font-weight: 700; font-size: 18px; letter-spacing: .01em; color: var(--muted); }
+:root[data-theme="dark"] ul.logos img { filter: grayscale(1) invert(1); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) ul.logos img { filter: grayscale(1) invert(1); } }
+.proof figure.pull { margin: 28px 0 0; }
+.proof .quote { font-size: 21px; line-height: 1.45; margin-bottom: 10px; }
+.proof figcaption { font-family: var(--sans); font-size: 13px; color: var(--muted); padding-left: 18px; }
 .contact { font-family: var(--mono); font-size: 22px; }
 .quote { border-left: 2px solid var(--ink); padding-left: 16px; margin: 0 0 18px; max-width: 64ch; }
 
@@ -184,6 +197,7 @@ button.theme:hover { text-decoration: underline; color: var(--ink); }
   .contact { font-size: 19px; }
   .margin .record { margin-top: 34px; }
   .record.facts dt { margin-top: 0; }
+  .proof { margin-top: 40px; } .proof .quote { font-size: 18.5px; } ul.logos { gap: 14px 32px; }
   table.arms td:nth-child(2) { white-space: normal; }
   table.arms td.num { width: 34px; }
 }
