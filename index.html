@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Frayst: Proof Sprint for agents that change state</title>
-<meta name="description" content="A two-week, fixed-fee Proof Sprint for coding, DevOps and billing agents: a 5-Arm Proof Card on 200+ unseen tasks, with a strict go/no-go before you train or swap models.">
-<meta property="og:title" content="Frayst: Proof Sprint for agents that change state"><meta property="og:description" content="A two-week, fixed-fee Proof Sprint for coding, DevOps and billing agents: a 5-Arm Proof Card on 200+ unseen tasks, with a strict go/no-go before you train or swap models.">
+<title>Frayst: find out which AI model your agent should run on</title>
+<meta name="description" content="In two weeks, for a fixed price, Frayst tests your AI agent&#x27;s options side by side on your own real tasks, and tells you which one to trust and whether training your own model is worth it.">
+<meta property="og:title" content="Frayst: find out which AI model your agent should run on"><meta property="og:description" content="In two weeks, for a fixed price, Frayst tests your AI agent&#x27;s options side by side on your own real tasks, and tells you which one to trust and whether training your own model is worth it.">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Frayst"><meta property="og:url" content="https://frayst.com/">
-<meta property="og:image" content="https://frayst.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Frayst: Proof Sprint for agents that change state.">
+<meta property="og:image" content="https://frayst.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Frayst: Know which AI model to trust, in two weeks.">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@fraystlabs"><meta name="twitter:image" content="https://frayst.com/og.png">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,18 +23,18 @@
 
 <section><div class="wrap grid12">
   <div class="main">
-    <p class="kicker">Proof Sprint &middot; 2 weeks &middot; fixed fee</p>
-    <h1>A two-week Proof Sprint for agents that change state.</h1>
-    <p class="lede">For coding, DevOps and billing agents that write to repos, infrastructure and ledgers. In two weeks, for a fixed fee, you get a 5-Arm Proof Card: your options measured side by side on tasks none of them has seen, with every side effect counted. Then a strict go/no-go on RL.</p>
-    <p>Often a better prompt is enough. The card tells you when it isn&rsquo;t.</p>
-    <div class="btnrow"><a class="btn primary" href="mailto:pilots@frayst.com?subject=Proof%20Sprint">Book a Proof Sprint</a><a class="btn" href="#card">See the Proof Card</a></div>
+    <p class="kicker">Proof Sprint &middot; 2 weeks &middot; fixed price</p>
+    <h1>Find out which AI model your agent should run on, in two weeks.</h1>
+    <p class="lede">Your AI agent does real work: it changes code, runs servers, sends bills. Before you switch the model behind it, or pay to train your own, we test your options side by side on your own real tasks. You see which one gets the job done without costly mistakes.</p>
+    <p>Often a better prompt is all you need. We&rsquo;ll tell you when it isn&rsquo;t.</p>
+    <div class="btnrow"><a class="btn primary" href="mailto:pilots@frayst.com?subject=Proof%20Sprint">Book a Proof Sprint</a><a class="btn" href="#card">See what you get</a></div>
   </div>
-  <aside class="margin"><div class="record facts"><div class="head"><span>Proof Sprint</span><span>fixed fee</span></div><dl>
-    <dt>Length</dt><dd>2 weeks</dd>
-    <dt>Fee</dt><dd>$15k&ndash;$25k</dd>
-    <dt>For</dt><dd>Coding, DevOps and billing agents</dd>
-    <dt>You get</dt><dd>5-Arm Proof Card and a go/no-go on RL</dd>
-    <dt>Runs in</dt><dd>Your VPC</dd>
+  <aside class="margin"><div class="record facts"><div class="head"><span>Proof Sprint</span><span>fixed price</span></div><dl>
+    <dt>Time</dt><dd>2 weeks</dd>
+    <dt>Price</dt><dd>$15k&ndash;$25k</dd>
+    <dt>For</dt><dd>AI agents that write code, run servers or handle billing</dd>
+    <dt>You get</dt><dd>A report card on 5 options, and a clear yes or no</dd>
+    <dt>Your data</dt><dd>Stays in your own cloud</dd>
   </dl></div></aside>
 </div></section>
 
@@ -42,65 +42,71 @@
   <div class="main">
     <p class="stamp">Deadline &middot; 14 January 2027</p>
     <h2>OpenAI fine-tune shutdown (Jan 14, 2027)</h2>
-    <p>On 14 January 2027, OpenAI retires GPT-4o and GPT-4.1, and the models fine-tuned on them stop serving with them. If your agent runs on one of those fine-tunes, you are about to swap models whether you planned to or not.</p>
-    <p>Swapping on a handful of spot checks is how silent regressions ship: a refund issued twice, a migration that drops a table, a deploy that touches the wrong cluster. A Proof Sprint gives you a state-verified 5-Arm Proof Card <i>before</i> you swap:</p>
+    <p>On 14 January 2027, OpenAI switches off GPT-4o and GPT-4.1, including the custom (&ldquo;fine-tuned&rdquo;) versions companies built on them. If your product runs on one, you have to move to a different model, whether you planned to or not.</p>
+    <p>The danger: a new model can look fine in a quick demo, then slip up in real use. It refunds a customer twice, deletes the wrong file, or changes the wrong server.</p>
+    <p>A Proof Sprint checks before you switch:</p>
     <ul class="plain">
-      <li>Your fine-tune&rsquo;s own logged work becomes the task set, and every task checks the end state of the repo, cluster or ledger, not just the reply.</li>
-      <li>Every candidate (the frontier replacement, the same model with an optimised prompt, and an open specialist you own) runs on the same 200+ sealed tasks.</li>
-      <li>You choose the replacement on success, side effects, cost per success and latency, with intervals, not on a demo.</li>
+      <li>We turn the work your current model already does into a test.</li>
+      <li>Every option takes the same test: OpenAI&rsquo;s replacement, the same model with better instructions, and a model you own outright.</li>
+      <li>We check what actually changed in your systems, not just what the AI said it did.</li>
+      <li>You get a clear answer on what to switch to, with the numbers behind it.</li>
     </ul>
-    <p>A sprint takes two weeks, so there is still time to have the card before the cutoff.</p>
-    <div class="btnrow"><a class="btn primary" href="mailto:pilots@frayst.com?subject=Jan%2014%20migration">Plan my migration</a></div>
+    <p>It takes two weeks, so there&rsquo;s still time before the deadline.</p>
+    <div class="btnrow"><a class="btn primary" href="mailto:pilots@frayst.com?subject=Jan%2014%20switch">Plan my switch</a></div>
   </div>
 </div></section>
 
 <section id="card"><div class="wrap grid12">
   <div class="main">
-    <h2>The 5-Arm Proof Card</h2>
-    <p>Five arms in one harness: the same tools, prompt template, turn limits and sealed tasks, all scored by the same state checks.</p>
+    <h2>What you get: the 5-Arm Proof Card</h2>
+    <p>A one-page report card that compares five options on the same test, with the same tasks, the same rules and the same scoring.</p>
   </div>
-  <div class="full"><table class="arms"><thead><tr><th scope="col"><span class="sr">Number</span></th><th scope="col">Arm</th><th scope="col">What it is</th></tr></thead><tbody><tr><td class="num">01</td><td>Base</td><td>Your open base model, as is. The floor.</td></tr><tr><td class="num">02</td><td>Frontier</td><td>The strongest frontier API model at its default settings. What most teams swap to.</td></tr><tr><td class="num">03</td><td>Frontier + GEPA</td><td>The same frontier model with a GEPA-optimised prompt, tuned on training tasks only. The bar RL has to clear.</td></tr><tr><td class="num">04</td><td>Standard RL</td><td>Your open model trained with ordinary pass/fail rewards. What RL usually buys.</td></tr><tr class="us"><td class="num">05</td><td>Verified Open Specialist</td><td>Your open model trained against state-verified rewards that check the end state and penalise side effects. Weights you own.</td></tr></tbody></table></div>
+  <div class="full"><table class="arms"><thead><tr><th scope="col"><span class="sr">Number</span></th><th scope="col">Option</th><th scope="col">In plain words</th></tr></thead><tbody><tr><td class="num">01</td><td>Base</td><td>A free, open AI model, as it comes. The starting point.</td></tr><tr><td class="num">02</td><td>Frontier</td><td>The best paid AI model, as it comes. What most teams switch to.</td></tr><tr><td class="num">03</td><td>Frontier + GEPA</td><td>The same paid model with its instructions automatically improved. Often this alone is enough, so it&rsquo;s the option to beat.</td></tr><tr><td class="num">04</td><td>Standard RL</td><td>An open model given extra training the usual way: rewarded whenever a task <i>looks</i> finished.</td></tr><tr class="us"><td class="num">05</td><td>Verified Open Specialist</td><td>An open model we train for you, rewarded only when the job is truly done and nothing else was broken. You own it.</td></tr></tbody></table></div>
   <div class="main">
-    <p class="after">For every arm, the card reports success on the first try and on four tries out of four, with 95% intervals; the side-effect rate from the effect ledger; cost per successful task; and p95 latency. It also reports the grader&rsquo;s own false-accept and false-reject rates, checked by hand. The sealed set&rsquo;s hash goes on the card before training starts, and the set is opened once.</p>
-    <p class="note">Frayst started out auditing graders that pay for wrong work. That is why the card measures the grader, not just the models.</p>
+    <p class="after">For each option the card shows how often it gets the job done, how often it makes changes nobody asked for, what each finished task costs, and how fast it is. A person also spot-checks the scoring, so you know how far to trust it.</p>
+    <p>We lock the final test away before any training starts and open it only once, so no option gets a peek.</p>
+    <p class="note">Frayst started out catching AI tests that reward the wrong answer. That&rsquo;s why we check the scoring too, not just the models.</p>
   </div>
 </div></section>
 
 <section id="gate"><div class="wrap grid12">
   <div class="main">
-    <h2>A strict go/no-go on RL</h2>
-    <p>We recommend RL only when the Verified Open Specialist clears all three bars. If it misses any one, the card says no-go and the recommendation is the cheaper arm.</p>
+    <h2>A clear yes or no on training your own model</h2>
+    <p>Training your own model costs time and money, so we only say yes when ours passes all three tests below. If it misses even one, we tell you to go with the simpler option.</p>
   </div>
   <div class="full results">
-    <div><p class="big">&ge;5 pp</p><p>over <b>Frontier + GEPA</b>, the strongest arm without training. Beating the base model doesn&rsquo;t count.</p><p class="src">Task-level difference, with its interval</p></div>
-    <div><p class="big">&ge;200</p><p><b>unseen tasks</b>, all from after a 14-day embargo on the training data. Sealed before training, opened once.</p><p class="src">Held out by time, entity and template</p></div>
-    <div><p class="big">0%</p><p><b>side-effect regression.</b> The specialist may not add a single write, delete or charge the task never asked for.</p><p class="src">Counted from the effect ledger, not judged by a model</p></div>
+    <div><p class="big">5+ points</p><p>better than <b>the best paid model with improved instructions</b>. Beating the free model isn&rsquo;t enough.</p><p class="src">&ge;5 pp over Frontier + GEPA</p></div>
+    <div><p class="big">200+</p><p><b>tasks it has never seen</b>, taken from at least two weeks after its practice tasks, so it can&rsquo;t have memorised the answers.</p><p class="src">&ge;200 unseen tasks &middot; 14-day embargo</p></div>
+    <div><p class="big">Zero</p><p><b>new unwanted changes</b>. Not one extra charge, deleted file or edit nobody asked for.</p><p class="src">0% side-effect regression</p></div>
   </div>
 </div></section>
 
 <section><div class="wrap grid12">
-  <div class="main"><h2>How the two weeks run</h2></div>
+  <div class="main"><h2>What happens in the two weeks</h2></div>
   <div class="full steps">
-    <div><h3>Days 1&ndash;3 &middot; Tasks from your traces</h3><p>We read your agent&rsquo;s traces inside your VPC and compile state-verified tasks. We split them by time with a 14-day embargo, and seal at least 200 for the eval.</p></div>
-    <div><h3>Days 4&ndash;8 &middot; Five arms</h3><p>Base, Frontier and Frontier + GEPA run first. Standard RL and the Verified Open Specialist then train on the training split only.</p></div>
-    <div><h3>Days 9&ndash;10 &middot; The card</h3><p>We open the sealed set once, score all five arms and deliver the Proof Card. Go: the specialist&rsquo;s weights and a shadow-mode rollout plan. No-go: the winning prompt, ready to ship.</p></div>
+    <div><h3>Days 1&ndash;3 &middot; We build the test</h3><p>Inside your own cloud, we take real examples of your agent&rsquo;s work and turn them into tasks we can check. At least 200 are locked away as the final test.</p></div>
+    <div><h3>Days 4&ndash;8 &middot; We try five options</h3><p>The ready-made options go first. Then we train the two custom ones, using only the practice tasks.</p></div>
+    <div><h3>Days 9&ndash;10 &middot; You get the report card</h3><p>We open the final test once, score all five options and hand you the card. If it&rsquo;s a yes: the trained model and a safe plan to roll it out. If it&rsquo;s a no: the best instructions, ready to use.</p></div>
   </div>
 </div></section>
 
 <section id="security"><div class="wrap grid12">
-  <div class="main"><h2>Enterprise security &amp; VPC architecture</h2></div>
+  <div class="main">
+    <h2>Enterprise security &amp; VPC architecture</h2>
+    <p>Ready for your security review. In plain terms:</p>
+  </div>
   <div class="full two quad">
-    <div><h3>PII scrubbed in your VPC</h3><p>Traces are scrubbed before they leave your network. Pseudonyms use a per-tenant salt and stay consistent across traces and state snapshots. Fail-closed: without the salt, nothing is exported.</p></div>
-    <div><h3>The traces you already have</h3><p>We ingest OpenTelemetry, Langfuse and LangSmith traces, so your agent doesn&rsquo;t need a new SDK to start.</p></div>
-    <div><h3>Zero-LLM Shadow-CDC effect ledgers</h3><p>Every write, delete and charge is captured by change-data-capture on a shadow copy of your state, with no LLM in the path. Side effects are counted from the ledger, not judged by a model.</p></div>
-    <div><h3>Shadow-mode canary &amp; pre-commit gates</h3><p>A new model first runs in shadow beside the current one, with no writes. Once it is live, a runtime pre-commit gate checks each state-changing action before it lands and escalates what it can&rsquo;t verify.</p></div>
+    <div><h3>Personal data never leaves your network</h3><p>Names, emails and account numbers are swapped for stand-ins inside your own cloud before anything reaches us. If that step fails, nothing is sent at all.</p><p class="tag">Client-VPC PII scrubbing &middot; fail-closed, per-tenant salt</p></div>
+    <div><h3>Works with the records you already keep</h3><p>Nothing new to install in your product. We read the logs your team already collects.</p><p class="tag">OpenTelemetry &middot; Langfuse &middot; LangSmith trace ingestion</p></div>
+    <div><h3>Every change is tracked by plain code, not by AI</h3><p>We keep an exact list of everything the agent changed: every edit, deletion and charge. No AI gets to decide what counts as a mistake.</p><p class="tag">Zero-LLM Shadow-CDC effect ledgers</p></div>
+    <div><h3>A safety check before anything real happens</h3><p>A new model first practises next to your current one without touching anything real. Once it&rsquo;s live, every risky action is checked before it goes through, and anything doubtful is held back.</p><p class="tag">Shadow-mode canary &middot; runtime pre-commit safety gates</p></div>
   </div>
 </div></section>
 
 <section id="contact"><div class="wrap grid12">
   <div class="main">
     <h2>Book a Proof Sprint</h2>
-    <p>Tell us what your agent does and where its traces live. If they can&rsquo;t support 200 sealed tasks, we&rsquo;ll say so on the first call.</p>
+    <p>Tell us what your agent does and what records it keeps. If there isn&rsquo;t enough to build a fair test, we&rsquo;ll tell you on the first call.</p>
     <p class="contact"><a href="mailto:pilots@frayst.com?subject=Proof%20Sprint">pilots@frayst.com</a></p>
     <p class="note">Everything else: <a href="mailto:hello@frayst.com">hello@frayst.com</a></p>
   </div>
