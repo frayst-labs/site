@@ -134,6 +134,18 @@ tr.us td { font-weight: 500; }
 .btnrow { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 16px; }
 .btn { font-family: var(--sans); font-size: 14px; border: 1px solid var(--ink); padding: 9px 14px; text-decoration: none; }
 .btn[aria-disabled] { color: var(--muted); border-color: var(--grey); border-style: dashed; }
+.btn.primary { background: var(--ink); color: var(--paper); font-weight: 500; }
+
+/* live page: sprint facts, the Jan 14 callout, the five arms */
+.margin .record { margin-top: 6px; }
+.record.facts dl { grid-template-columns: 84px 1fr; row-gap: 2px; }
+section.alert { background: var(--soft); }
+.stamp { display: inline-block; font-family: var(--mono); font-size: 13px; border: 1px solid var(--ink); padding: 3px 9px; margin: 0 0 20px; }
+.main .stamp + h2 { margin-top: 0; }
+table.arms { margin: 10px 0 30px; border-top: 2px solid var(--ink); }
+table.arms td:nth-child(2) { font-weight: 500; white-space: nowrap; }
+table.arms td.num { width: 56px; color: var(--muted); }
+.two.quad { row-gap: 34px; }
 .contact { font-family: var(--mono); font-size: 22px; }
 .quote { border-left: 2px solid var(--ink); padding-left: 16px; margin: 0 0 18px; max-width: 64ch; }
 
@@ -169,9 +181,12 @@ button.theme:hover { text-decoration: underline; color: var(--ink); }
   .toc { position: static; margin: 0 0 18px; }
   .hide-sm { display: none; }
   .contact { font-size: 19px; }
+  .margin .record { margin-top: 34px; }
+  table.arms td:nth-child(2) { white-space: normal; }
+  table.arms td.num { width: 34px; }
 }
 @media print {
-  .preview, nav.primary, .cta, footer.site, .skip { display: none; }
+  .preview, nav.primary, .cta, footer.site, .skip, .btnrow, button.switch { display: none; }
   body { font-size: 15px; } h1 { font-size: 30px; } h2 { font-size: 21px; } .lede { font-size: 16.5px; }
   section { padding: 18px 0; } .results .big { font-size: 34px; } .steps p, .results p { font-size: 14.5px; }
   .results > div, .steps > div { break-inside: avoid; }

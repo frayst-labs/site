@@ -1,11 +1,11 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Frayst: audits for RL environments and benchmarks</title>
-<meta name="description" content="Frayst audits RL environments and benchmarks: it finds where they reward the wrong thing, proves each case by running it, and delivers a checked fix.">
-<meta property="og:title" content="Frayst: audits for RL environments and benchmarks"><meta property="og:description" content="Frayst audits RL environments and benchmarks: it finds where they reward the wrong thing, proves each case by running it, and delivers a checked fix.">
+<title>Frayst: Proof Sprint for agents that change state</title>
+<meta name="description" content="A two-week, fixed-fee Proof Sprint for coding, DevOps and billing agents: a 5-Arm Proof Card on 200+ unseen tasks, with a strict go/no-go before you train or swap models.">
+<meta property="og:title" content="Frayst: Proof Sprint for agents that change state"><meta property="og:description" content="A two-week, fixed-fee Proof Sprint for coding, DevOps and billing agents: a 5-Arm Proof Card on 200+ unseen tasks, with a strict go/no-go before you train or swap models.">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Frayst"><meta property="og:url" content="https://frayst.com/">
-<meta property="og:image" content="https://frayst.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Frayst: integrity testing for RL training environments">
+<meta property="og:image" content="https://frayst.com/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Frayst: Proof Sprint for agents that change state.">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@fraystlabs"><meta name="twitter:image" content="https://frayst.com/og.png">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,28 +17,92 @@
 
 <header class="site"><div class="wrap bar">
   <a class="brand" href="/" aria-label="Frayst, home"><svg viewBox="16 14 94 92" aria-hidden="true"><rect x="16" y="14" width="44" height="92"/><rect x="59.5" y="14" width="50.5" height="8"/><rect x="59.5" y="28" width="45.5" height="8"/><rect x="59.5" y="42" width="10.5" height="8"/><rect x="59.5" y="56" width="22.5" height="8"/><rect x="59.5" y="70" width="28.5" height="8"/><rect x="59.5" y="84" width="6.5" height="8"/><rect x="59.5" y="98" width="3.5" height="8"/><rect x="90" y="56" width="12" height="8"/></svg><span>FRAYST</span></a>
-  
   <div class="actions"><button class="theme switch" type="button" role="switch" aria-checked="false" aria-label="Dark mode"><span class="knob"></span></button><a class="cta" href="mailto:pilots@frayst.com">pilots@frayst.com</a></div>
 </div></header>
 <main id="content">
 
 <section><div class="wrap grid12">
   <div class="main">
-    <p class="kicker">Frayst</p>
-    <h1>We audit RL environments and benchmarks.</h1>
-    <p class="lede">We find where they reward the wrong thing: wrong work that passes, correct work that fails, and damage the grader never checks. Every finding is proven by running it, and comes with a fix we&rsquo;ve checked.</p>
-    <p>Not a list of suspicions: each hole comes with a script that shows it being paid, and a fix that keeps correct work passing.</p>
-    <h2>What we&rsquo;ve found</h2>
+    <p class="kicker">Proof Sprint &middot; 2 weeks &middot; fixed fee</p>
+    <h1>A two-week Proof Sprint for agents that change state.</h1>
+    <p class="lede">For coding, DevOps and billing agents that write to repos, infrastructure and ledgers. In two weeks, for a fixed fee, you get a 5-Arm Proof Card: your options measured side by side on tasks none of them has seen, with every side effect counted. Then a strict go/no-go on RL.</p>
+    <p>Often a better prompt is enough. The card tells you when it isn&rsquo;t.</p>
+    <div class="btnrow"><a class="btn primary" href="mailto:pilots@frayst.com?subject=Proof%20Sprint">Book a Proof Sprint</a><a class="btn" href="#card">See the Proof Card</a></div>
+  </div>
+  <aside class="margin"><div class="record facts"><div class="head"><span>Proof Sprint</span><span>fixed fee</span></div><dl>
+    <dt>Length</dt><dd>2 weeks</dd>
+    <dt>Fee</dt><dd>$15k&ndash;$25k</dd>
+    <dt>For</dt><dd>Coding, DevOps and billing agents</dd>
+    <dt>You get</dt><dd>5-Arm Proof Card and a go/no-go on RL</dd>
+    <dt>Runs in</dt><dd>Your VPC</dd>
+  </dl></div></aside>
+</div></section>
+
+<section class="alert" id="jan-14"><div class="wrap grid12">
+  <div class="main">
+    <p class="stamp">Deadline &middot; 14 January 2027</p>
+    <h2>OpenAI fine-tune shutdown (Jan 14, 2027)</h2>
+    <p>On 14 January 2027, OpenAI retires GPT-4o and GPT-4.1, and the models fine-tuned on them stop serving with them. If your agent runs on one of those fine-tunes, you are about to swap models whether you planned to or not.</p>
+    <p>Swapping on a handful of spot checks is how silent regressions ship: a refund issued twice, a migration that drops a table, a deploy that touches the wrong cluster. A Proof Sprint gives you a state-verified 5-Arm Proof Card <i>before</i> you swap:</p>
     <ul class="plain">
-      <li><b>A grader with holes misleads training.</b> We trained a model against a public task set&rsquo;s grader as shipped. That grader scored it 92.6%; checked properly, it succeeded 68.1% of the time. Training against the fixed grader left unwanted side effects in 4.6% of runs, against 26.9% with the grader as shipped.</li>
-      <li><b>Graders pay for damage.</b> In a public CRM agent benchmark, 18 of 30 tasks gave full marks to an end state that included changes the task never asked for.</li>
-      <li><b>Graders fail good work.</b> In the same benchmark, the grader failed 125 of 450 agent runs, and 26 of those 125 were correct work: about one failed run in five.</li>
+      <li>Your fine-tune&rsquo;s own logged work becomes the task set, and every task checks the end state of the repo, cluster or ledger, not just the reply.</li>
+      <li>Every candidate (the frontier replacement, the same model with an optimised prompt, and an open specialist you own) runs on the same 200+ sealed tasks.</li>
+      <li>You choose the replacement on success, side effects, cost per success and latency, with intervals, not on a demo.</li>
     </ul>
-    <p class="note">The CRM figures are interim: our own reading, not yet blind-reviewed. We name a benchmark only after its maintainers have had our findings for at least 10 days. A paper with the full method and results follows in December 2026.</p>
-    <h2>Work with us</h2>
-    <p>Send us an environment, a benchmark or a sample of your training tasks. You get each hole, the script that proves it, and a checked fix.</p>
-    <p class="contact"><a href="mailto:pilots@frayst.com">pilots@frayst.com</a></p>
-    <p class="note">For an audit of your own environments, or a copy of our brief. Everything else: <a href="mailto:hello@frayst.com">hello@frayst.com</a></p>
+    <p>A sprint takes two weeks, so there is still time to have the card before the cutoff.</p>
+    <div class="btnrow"><a class="btn primary" href="mailto:pilots@frayst.com?subject=Jan%2014%20migration">Plan my migration</a></div>
+  </div>
+</div></section>
+
+<section id="card"><div class="wrap grid12">
+  <div class="main">
+    <h2>The 5-Arm Proof Card</h2>
+    <p>Five arms in one harness: the same tools, prompt template, turn limits and sealed tasks, all scored by the same state checks.</p>
+  </div>
+  <div class="full"><table class="arms"><thead><tr><th scope="col"><span class="sr">Number</span></th><th scope="col">Arm</th><th scope="col">What it is</th></tr></thead><tbody><tr><td class="num">01</td><td>Base</td><td>Your open base model, as is. The floor.</td></tr><tr><td class="num">02</td><td>Frontier</td><td>The strongest frontier API model at its default settings. What most teams swap to.</td></tr><tr><td class="num">03</td><td>Frontier + GEPA</td><td>The same frontier model with a GEPA-optimised prompt, tuned on training tasks only. The bar RL has to clear.</td></tr><tr><td class="num">04</td><td>Standard RL</td><td>Your open model trained with ordinary pass/fail rewards. What RL usually buys.</td></tr><tr class="us"><td class="num">05</td><td>Verified Open Specialist</td><td>Your open model trained against state-verified rewards that check the end state and penalise side effects. Weights you own.</td></tr></tbody></table></div>
+  <div class="main">
+    <p class="after">For every arm, the card reports success on the first try and on four tries out of four, with 95% intervals; the side-effect rate from the effect ledger; cost per successful task; and p95 latency. It also reports the grader&rsquo;s own false-accept and false-reject rates, checked by hand. The sealed set&rsquo;s hash goes on the card before training starts, and the set is opened once.</p>
+    <p class="note">Frayst started out auditing graders that pay for wrong work. That is why the card measures the grader, not just the models.</p>
+  </div>
+</div></section>
+
+<section id="gate"><div class="wrap grid12">
+  <div class="main">
+    <h2>A strict go/no-go on RL</h2>
+    <p>We recommend RL only when the Verified Open Specialist clears all three bars. If it misses any one, the card says no-go and the recommendation is the cheaper arm.</p>
+  </div>
+  <div class="full results">
+    <div><p class="big">&ge;5 pp</p><p>over <b>Frontier + GEPA</b>, the strongest arm without training. Beating the base model doesn&rsquo;t count.</p><p class="src">Task-level difference, with its interval</p></div>
+    <div><p class="big">&ge;200</p><p><b>unseen tasks</b>, all from after a 14-day embargo on the training data. Sealed before training, opened once.</p><p class="src">Held out by time, entity and template</p></div>
+    <div><p class="big">0%</p><p><b>side-effect regression.</b> The specialist may not add a single write, delete or charge the task never asked for.</p><p class="src">Counted from the effect ledger, not judged by a model</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap grid12">
+  <div class="main"><h2>How the two weeks run</h2></div>
+  <div class="full steps">
+    <div><h3>Days 1&ndash;3 &middot; Tasks from your traces</h3><p>We read your agent&rsquo;s traces inside your VPC and compile state-verified tasks. We split them by time with a 14-day embargo, and seal at least 200 for the eval.</p></div>
+    <div><h3>Days 4&ndash;8 &middot; Five arms</h3><p>Base, Frontier and Frontier + GEPA run first. Standard RL and the Verified Open Specialist then train on the training split only.</p></div>
+    <div><h3>Days 9&ndash;10 &middot; The card</h3><p>We open the sealed set once, score all five arms and deliver the Proof Card. Go: the specialist&rsquo;s weights and a shadow-mode rollout plan. No-go: the winning prompt, ready to ship.</p></div>
+  </div>
+</div></section>
+
+<section id="security"><div class="wrap grid12">
+  <div class="main"><h2>Enterprise security &amp; VPC architecture</h2></div>
+  <div class="full two quad">
+    <div><h3>PII scrubbed in your VPC</h3><p>Traces are scrubbed before they leave your network. Pseudonyms use a per-tenant salt and stay consistent across traces and state snapshots. Fail-closed: without the salt, nothing is exported.</p></div>
+    <div><h3>The traces you already have</h3><p>We ingest OpenTelemetry, Langfuse and LangSmith traces, so your agent doesn&rsquo;t need a new SDK to start.</p></div>
+    <div><h3>Zero-LLM Shadow-CDC effect ledgers</h3><p>Every write, delete and charge is captured by change-data-capture on a shadow copy of your state, with no LLM in the path. Side effects are counted from the ledger, not judged by a model.</p></div>
+    <div><h3>Shadow-mode canary &amp; pre-commit gates</h3><p>A new model first runs in shadow beside the current one, with no writes. Once it is live, a runtime pre-commit gate checks each state-changing action before it lands and escalates what it can&rsquo;t verify.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap grid12">
+  <div class="main">
+    <h2>Book a Proof Sprint</h2>
+    <p>Tell us what your agent does and where its traces live. If they can&rsquo;t support 200 sealed tasks, we&rsquo;ll say so on the first call.</p>
+    <p class="contact"><a href="mailto:pilots@frayst.com?subject=Proof%20Sprint">pilots@frayst.com</a></p>
+    <p class="note">Everything else: <a href="mailto:hello@frayst.com">hello@frayst.com</a></p>
   </div>
 </div></section>
 </main>
